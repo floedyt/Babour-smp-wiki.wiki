@@ -1,0 +1,1 @@
+All of the datapacks and crafting recipes.
